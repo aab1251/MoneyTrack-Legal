@@ -13,5 +13,5 @@ Si encuentras algún error o tienes sugerencias sobre estos documentos, puedes [
 
 ---
 
-Última actualización: enero 2025
+Política de Privacidad actualizada: 27 de diciembre de 2026
 
