@@ -1,60 +1,62 @@
-# Política de Privacidad de MoneyTrack
+# Política de Privacidad
 
-Última actualización: 27 de diciembre de 2026
+Última actualización: 28 de diciembre de 2026
 
-## 1. Responsable
+Responsable: Alejandro Barrantes, desarrollador de MoneyTrack, República Argentina. Acá te contamos qué datos tratamos, para qué y cómo controlarlos.
 
-Alejandro Barrantes, desarrollador de MoneyTrack.
-Domicilio: República Argentina
-Contacto de privacidad: barrantesabdeveloper@gmail.com
+## 1. Lo que queda en tu teléfono
 
-## 2. Qué queda solo en tu teléfono
+Tus ingresos, gastos, cuentas, tarjetas, categorías, presupuestos, inversiones y los comprobantes o correos que proceses se guardan en tu dispositivo. No los recibimos.
 
-Tus ingresos, gastos, cuentas, tarjetas, categorías, presupuestos, inversiones y los comprobantes o correos que proceses se guardan en tu dispositivo. No los recibimos. Los archivos de respaldo los creás vos y quedan donde los guardes o compartas. La única excepción es la copia en la nube, si la activás (ver abajo).
+Los archivos de respaldo los creás vos y quedan donde los guardes. La única excepción es la copia en la nube, si la activás.
 
-## 3. Qué datos tratamos en nuestros servidores
+## 2. Lo que tratamos en nuestros servidores
 
-**Cuenta (opcional).** Si iniciás sesión con Apple o Google guardamos una huella (HMAC) del identificador que ese proveedor nos da y otra de tu email, y las fechas de alta y último ingreso. Tu nombre y tu email quedan en tu teléfono, no en nuestra base. Finalidad: reconocerte y darte acceso a las funciones que requieren cuenta.
+- Cuenta (opcional): una huella cifrada (HMAC) del identificador de Apple o Google y de tu email, y las fechas de alta y último ingreso. Tu nombre y tu email quedan en tu teléfono.
+- Copia en la nube (opcional): tus datos se cifran en el teléfono (AES-256) antes de subir. No podemos leerla ni recuperar la clave. Vemos su tamaño y fecha, y conservamos la vigente y la anterior.
+- Círculos: nombre visible, alias de pago si lo cargás, grupos, miembros (incluidas personas sin cuenta que agregues), gastos, pagos, saldos, comentarios, actividad, invitaciones, token de notificaciones e identificador de instalación.
+- Analítica de uso: identificador aleatorio de instalación; modelo y tipo de dispositivo, versión del sistema y de la app; región, idioma y país de la tienda; origen de la instalación; pantallas visitadas, sesiones, anuncios vistos, respuestas a la encuesta inicial y estado de la suscripción. Deducimos un país aproximado de la conexión, sin guardar la dirección IP. No enviamos montos, categorías ni descripciones.
+- Suscripciones: el identificador de compra que entrega la tienda. No recibimos datos de tu tarjeta.
+- Comentarios que nos envíes: el texto, tu email si lo escribís, datos de la instalación y dirección IP, para responderte y evitar abusos.
 
-**Copia en la nube (opcional).** Tus datos financieros se cifran en tu teléfono (AES-256) antes de subir. La clave la tenés solo vos: no podemos leer la copia ni recuperarla si perdés la clave y el teléfono. Vemos su tamaño y su fecha. Conservamos la copia vigente y la anterior. La borrás en Perfil › Tus datos › Copia en la nube, o al eliminar la cuenta.
+Lo que cargás en un grupo de Círculos lo ven sus integrantes. Viaja y se guarda cifrado, pero no de extremo a extremo: nuestros servidores pueden leerlo para prestar el servicio.
 
-**Círculos (gastos compartidos, requiere cuenta).** Tu nombre visible, los grupos, los miembros, los gastos y saldos que cargues, las invitaciones, el token de notificaciones y el identificador de instalación usado para reconocer tu suscripción. Lo que cargás en un grupo lo ven sus integrantes.
+## 3. Publicidad y servicios externos
 
-**Analítica de uso.** Un identificador aleatorio de instalación; plataforma, modelo y tipo de dispositivo, versión del sistema y de la app; región e idioma del teléfono; país de la tienda; origen de la instalación (incluida la atribución de Apple Search Ads o de Google Play); pantallas visitadas, sesiones, anuncios vistos, respuestas a la encuesta inicial y estado de la suscripción. Del pedido de conexión deducimos un país aproximado; la analítica no guarda tu dirección IP. No enviamos montos, categorías ni descripciones.
+La versión gratuita muestra anuncios de Google AdMob, que puede usar el identificador de publicidad y datos del dispositivo para mostrarlos, medirlos y detectar fraude.
 
-**Suscripciones.** El identificador de la transacción o compra que entregan App Store o Google Play, vinculado al identificador de instalación, para validar y restaurar tu suscripción. No recibimos datos de tu tarjeta: el cobro lo hacen Apple o Google.
+En iPhone te pedimos permiso de seguimiento y, en el Espacio Económico Europeo, Reino Unido y Suiza, tu consentimiento. Si no aceptás, los anuncios son no personalizados.
 
-**Comentarios que nos envíes.** El texto, tu email si lo escribís, el identificador de instalación, versión, idioma, dirección IP y datos técnicos del pedido, para responderte y evitar abusos.
-
-**Publicidad.** La versión gratuita muestra anuncios de Google AdMob. Google puede usar el identificador de publicidad y datos del dispositivo para mostrar y medir anuncios. En iPhone te pedimos permiso de seguimiento (App Tracking Transparency) y en el Espacio Económico Europeo, Reino Unido y Suiza, tu consentimiento. Si no aceptás, los anuncios son no personalizados.
-
-**Tipos de cambio.** Las consultas a servicios de cotización exponen tu dirección IP a esos servicios, sin datos tuyos.
+Las consultas de tipos de cambio exponen tu dirección IP al servicio de cotización, sin otros datos tuyos.
 
 ## 4. Base legal
 
-- Cuenta y Círculos: tu consentimiento expreso y la prestación del servicio que pediste.
+- Cuenta, copia en la nube y Círculos: tu consentimiento expreso y la prestación del servicio que pedís.
 - Suscripciones: la ejecución de la compra.
 - Analítica, seguridad y comentarios: nuestro interés legítimo en mantener y mejorar la app.
-- Publicidad personalizada: tu consentimiento, que podés retirar en cualquier momento.
+- Publicidad personalizada: tu consentimiento, que podés retirar cuando quieras.
 
 ## 5. Proveedores y transferencia internacional
 
-Usamos Cloudflare (servidor de cuentas), Supabase (base de datos), Vercel (servidor de Círculos, analítica y suscripciones), Google (analítica, publicidad e ingreso con Google), Apple (ingreso, pagos y atribución) y Expo (envío de notificaciones). Pueden tratar datos fuera de tu país, incluidos Estados Unidos, que Argentina no considera un país con nivel de protección adecuado. Al crear tu cuenta te pedimos consentimiento expreso para esa transferencia (art. 12, Ley 25.326). No vendemos tus datos.
+Usamos Cloudflare (servidor), Supabase (base de datos), Vercel (analítica y suscripciones de versiones anteriores), Google (analítica, publicidad e ingreso), Apple (ingreso, pagos y atribución) y Expo (notificaciones).
+
+Pueden tratar datos fuera de tu país, incluidos Estados Unidos, que Argentina no considera un país con protección adecuada. Al crear tu cuenta te pedimos consentimiento expreso para esa transferencia (art. 12, Ley 25.326). No vendemos tus datos.
 
 ## 6. Cuánto los conservamos
 
-- Cuenta: hasta que la elimines.
-- Círculos: hasta que elimines la cuenta. Ahí borramos tu nombre visible y tus datos de perfil y salís de los grupos. Los gastos y saldos ya registrados se conservan sin tu nombre para no alterar las cuentas de los demás.
-- Analítica, suscripciones y comentarios: mientras sean necesarios para su finalidad; luego se eliminan o se anonimizan. Podés pedir su supresión antes.
+- Cuenta y copia en la nube: hasta que las elimines.
+- Círculos: hasta que elimines la cuenta. Borramos tu nombre y perfil y salís de los grupos; los gastos ya registrados quedan sin tu nombre para no alterar las cuentas de los demás.
+- Analítica, suscripciones y comentarios: mientras sean necesarios; después se eliminan o anonimizan.
 
-Las copias técnicas de los proveedores pueden demorar un tiempo en purgarse.
+Las copias técnicas de los proveedores pueden demorar en purgarse.
 
-## 7. Cómo eliminar tu cuenta y tus datos
+## 7. Cómo borrar tu cuenta y tus datos
 
-- **En la app:** Perfil › Tus datos › Eliminar cuenta. Para borrar lo guardado en el teléfono: Perfil › Tus datos › Borrar todos los datos.
-- **Sin la app:** escribí a barrantesabdeveloper@gmail.com con el asunto "Eliminar cuenta MoneyTrack", desde el email de tu cuenta. La eliminamos dentro de los 5 días hábiles.
+- Cuenta: Perfil › Tus datos › Eliminar cuenta.
+- Datos del teléfono: Perfil › Tus datos › Borrar todos los datos.
+- Sin la app: escribí a barrantesabdeveloper@gmail.com desde el email de tu cuenta con el asunto «Eliminar cuenta MoneyTrack». La eliminamos dentro de los 5 días hábiles.
 
-Eliminar la cuenta **no cancela tu suscripción**. Cancelala desde App Store o Google Play.
+Eliminar la cuenta no cancela tu suscripción: cancelala en App Store o Google Play.
 
 ## 8. Tus derechos
 
@@ -62,46 +64,94 @@ Podés pedir acceso, rectificación, actualización, supresión u oposición esc
 
 La AGENCIA DE ACCESO A LA INFORMACIÓN PÚBLICA, en su carácter de Órgano de Control de la Ley N° 25.326, tiene la atribución de atender las denuncias y reclamos que interpongan quienes resulten afectados en sus derechos por incumplimiento de las normas vigentes en materia de protección de datos personales.
 
-Si estás en el Espacio Económico Europeo o el Reino Unido, además tenés derecho a la portabilidad, a limitar el tratamiento y a reclamar ante tu autoridad de protección de datos.
+En el Espacio Económico Europeo y el Reino Unido además podés pedir la portabilidad, limitar el tratamiento y reclamar ante tu autoridad de protección de datos.
 
 ## 9. Seguridad y menores
 
-Las conexiones con nuestros servidores van cifradas y el acceso a la base está restringido. Los datos guardados en tu teléfono dependen de la seguridad del dispositivo; podés activar el bloqueo biométrico. La app no está dirigida a menores de 13 años.
+Las conexiones van cifradas y el acceso a la base de datos está restringido. Lo guardado en tu teléfono depende de la seguridad del dispositivo; podés activar el bloqueo biométrico.
+
+La app no está dirigida a menores de 13 años.
 
 ## 10. Cambios
 
-Publicaremos aquí cualquier cambio con su fecha. Si cambia de forma relevante lo que hacemos con tus datos, te avisaremos en la app.
+Publicaremos cualquier cambio con su fecha y, si es relevante, te avisaremos en la app.
 
 ---
 
-# MoneyTrack Privacy Policy
+# Privacy Policy
 
-Last updated: December 27, 2026
+Last updated: December 28, 2026
 
-**Controller.** Alejandro Barrantes, developer of MoneyTrack. Address: Argentina. Privacy contact: barrantesabdeveloper@gmail.com.
+Controller: Alejandro Barrantes, developer of MoneyTrack, Argentina. This is what data we process, why, and how you control it.
 
-**Stays on your phone.** Your income, expenses, accounts, cards, categories, budgets, investments and any receipts or emails you process are stored on your device. We do not receive them. Backup files are created by you and stay wherever you save or share them. The only exception is the cloud copy, if you turn it on (see below).
+## 1. What stays on your phone
 
-**On our servers.**
-- *Account (optional):* coded fingerprints (HMAC) of your Apple or Google identifier and of your email, and sign-up and last sign-in dates. Your name and email stay on your phone, not in our database.
-- *Cloud copy (optional):* your financial data is encrypted on your phone (AES-256) before upload. Only you hold the key: we cannot read the copy or recover it if you lose both the key and the phone. We see its size and date. We keep the current copy and the previous one. Delete it in Profile › Your data › Cloud copy, or by deleting your account.
-- *Circles (needs an account):* display name, groups, members, shared expenses and balances, invites, notification token and installation identifier. Group members see what you add.
-- *Usage analytics:* random installation identifier, device and app details, region, language, store country, install source, screens, sessions, ads seen, onboarding answers and subscription status. An approximate country is derived from the connection; analytics does not store your IP address. No amounts, categories or descriptions.
-- *Subscriptions:* the store transaction or purchase identifier linked to the installation identifier. We never receive card details.
-- *Feedback:* your text, email if you enter it, installation identifier, app version, language, IP address and technical request data.
-- *Ads:* Google AdMob may use the advertising identifier and device data. We ask for tracking permission on iPhone and for consent in the EEA, UK and Switzerland; otherwise ads are non-personalized.
-- *Exchange rates:* rate services see your IP address, without any data about you.
+Your income, expenses, accounts, cards, categories, budgets, investments and any receipts or emails you process are stored on your device. We do not receive them.
 
-**Legal bases.** Express consent and performance of the service (account, Circles); performance of the purchase (subscriptions); legitimate interest (analytics, security, feedback); consent (personalized ads), which you can withdraw at any time.
+You create backup files and they stay where you save them. The only exception is the cloud copy, if you turn it on.
 
-**Providers and international transfers.** Cloudflare, Supabase, Vercel, Google, Apple and Expo may process data outside your country, including in the United States. We ask for your express consent when you create an account. We do not sell your data.
+## 2. What we process on our servers
 
-**Retention.** Account and Circles data until you delete your account; shared expenses already recorded stay without your name so other members' balances remain correct. Analytics, subscription and feedback data while needed for their purpose, then deleted or anonymized; you can ask for earlier deletion.
+- Account (optional): a coded fingerprint (HMAC) of your Apple or Google identifier and of your email, and sign-up and last sign-in dates. Your name and email stay on your phone.
+- Cloud copy (optional): your data is encrypted on the phone (AES-256) before upload. We cannot read it or recover the key. We see its size and date, and keep the current and previous copies.
+- Circles: display name, payment alias if you add one, groups, members (including people without an account you add), expenses, payments, balances, comments, activity, invites, notification token and installation identifier.
+- Usage analytics: random installation identifier; device model and type, system and app version; region, language and store country; install source; screens, sessions, ads seen, onboarding answers and subscription status. We derive an approximate country from the connection without storing the IP address. No amounts, categories or descriptions.
+- Subscriptions: the purchase identifier from the store. We never receive card details.
+- Feedback you send: the text, your email if you enter it, installation data and IP address, to reply and prevent abuse.
 
-**Delete your account and data.** In the app: Profile › Your data › Delete account. Without the app: email barrantesabdeveloper@gmail.com with the subject "Delete MoneyTrack account" from your account's address; we delete it within 5 business days. Deleting the account **does not cancel your subscription**; cancel it in the App Store or Google Play.
+What you add to a Circles group is seen by its members. It is encrypted in transit and at rest, but not end to end: our servers can read it to provide the service.
 
-**Your rights.** Access, rectification, erasure, objection and, in the EEA and UK, portability and restriction. Write to barrantesabdeveloper@gmail.com. In Argentina you may file a complaint with the Agencia de Acceso a la Información Pública; in the EEA or UK, with your data protection authority.
+## 3. Advertising and external services
 
-**Security and children.** Server connections are encrypted and database access is restricted. The app is not directed to children under 13.
+The free version shows Google AdMob ads. Google may use the advertising identifier and device data to show and measure them and to detect fraud.
 
-**Changes.** We publish changes here with their date and notify you in the app when they are significant.
+On iPhone we ask for tracking permission and, in the EEA, UK and Switzerland, for your consent. If you decline, ads are non-personalized.
+
+Exchange rate requests expose your IP address to the rate service, without other data about you.
+
+## 4. Legal bases
+
+- Account, cloud copy and Circles: your express consent and performance of the service you request.
+- Subscriptions: performance of the purchase.
+- Analytics, security and feedback: our legitimate interest in keeping and improving the app.
+- Personalized ads: your consent, which you can withdraw at any time.
+
+## 5. Providers and international transfers
+
+We use Cloudflare (server), Supabase (database), Vercel (analytics and subscriptions of older versions), Google (analytics, ads and sign-in), Apple (sign-in, payments and attribution) and Expo (notifications).
+
+They may process data outside your country, including the United States, which Argentina does not consider to have adequate protection. We ask for your express consent to that transfer when you create an account (art. 12, Law 25,326). We do not sell your data.
+
+## 6. How long we keep it
+
+- Account and cloud copy: until you delete them.
+- Circles: until you delete your account. We erase your name and profile and you leave the groups; recorded expenses stay without your name so others’ balances remain correct.
+- Analytics, subscriptions and feedback: while needed, then deleted or anonymized.
+
+Providers’ technical backups may take a while to be purged.
+
+## 7. Deleting your account and data
+
+- Account: Profile › Your data › Delete account.
+- Data on the phone: Profile › Your data › Erase all data.
+- Without the app: email barrantesabdeveloper@gmail.com from your account’s address with the subject “Delete MoneyTrack account”. We delete it within 5 business days.
+
+Deleting your account does not cancel your subscription: cancel it in the App Store or Google Play.
+
+## 8. Your rights
+
+You can ask for access, rectification, update, erasure or object by writing to barrantesabdeveloper@gmail.com. We answer access requests within 10 calendar days and rectification or erasure within 5 business days. Access is free at intervals of at least six months, unless you have a legitimate interest (art. 14, Law 25,326).
+
+In Argentina, the Agencia de Acceso a la Información Pública, as the authority for Law 25,326, handles complaints from anyone whose data protection rights have been breached.
+
+In the EEA and UK you can also ask for portability, restrict processing and complain to your data protection authority.
+
+## 9. Security and children
+
+Connections are encrypted and database access is restricted. Data on your phone depends on the device’s security; you can turn on biometric lock.
+
+The app is not directed to children under 13.
+
+## 10. Changes
+
+We publish any change with its date and, if significant, tell you in the app.
