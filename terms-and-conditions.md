@@ -30,7 +30,7 @@ Lo que cargues en un grupo lo ven sus integrantes. Los saldos son un registro en
 
 Cargá solo datos de otras personas que tengas derecho a usar. No está permitido publicar contenido ilegal, ofensivo, discriminatorio o que acose a alguien, ni suplantar identidades.
 
-Para denunciar un contenido o a un usuario, escribí a barrantesabdeveloper@gmail.com. Revisamos las denuncias dentro de las 24 horas y podemos quitar contenido o suspender cuentas que incumplan estas reglas.
+Podés denunciar un gasto, un comentario o a una persona desde la app, o escribiendo a barrantesabdeveloper@gmail.com. También podés bloquear a una persona: dejás de ver su nombre, sus comentarios y lo que escribe en los gastos, mientras que los importes se mantienen. Revisamos las denuncias dentro de las 24 horas y podemos quitar contenido o suspender cuentas que incumplan estas reglas.
 
 ## 5. Planes, pagos y renovación
 
@@ -116,7 +116,7 @@ What you add to a group is seen by its members. Balances are a record between yo
 
 Only add information about other people that you are entitled to use. Illegal, offensive, discriminatory or harassing content and impersonation are not allowed.
 
-To report content or a user, write to barrantesabdeveloper@gmail.com. We review reports within 24 hours and may remove content or suspend accounts that break these rules.
+You can report an expense, a comment or a person from the app, or by writing to barrantesabdeveloper@gmail.com. You can also block a person: you stop seeing their name, comments and what they write on expenses, while amounts stay. We review reports within 24 hours and may remove content or suspend accounts that break these rules.
 
 ## 5. Plans, payments and renewal
 

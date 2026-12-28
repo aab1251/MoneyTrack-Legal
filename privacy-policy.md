@@ -14,7 +14,7 @@ Los archivos de respaldo los creás vos y quedan donde los guardes. La única ex
 
 - Cuenta (opcional): una huella cifrada (HMAC) del identificador de Apple o Google y de tu email, y las fechas de alta y último ingreso. Tu nombre y tu email quedan en tu teléfono.
 - Copia en la nube (opcional): tus datos se cifran en el teléfono (AES-256) antes de subir. No podemos leerla ni recuperar la clave. Vemos su tamaño y fecha, y conservamos la vigente y la anterior.
-- Círculos: nombre visible, alias de pago si lo cargás, grupos, miembros (incluidas personas sin cuenta que agregues), gastos, pagos, saldos, comentarios, actividad, invitaciones, token de notificaciones e identificador de instalación.
+- Círculos: nombre visible, alias de pago si lo cargás, grupos, miembros (incluidas personas sin cuenta que agregues), gastos, pagos, saldos, comentarios, actividad, invitaciones, denuncias (con una copia del contenido denunciado), personas bloqueadas, token de notificaciones e identificador de instalación.
 - Analítica de uso: identificador aleatorio de instalación; modelo y tipo de dispositivo, versión del sistema y de la app; región, idioma y país de la tienda; origen de la instalación; pantallas visitadas, sesiones, anuncios vistos, respuestas a la encuesta inicial y estado de la suscripción. Deducimos un país aproximado de la conexión, sin guardar la dirección IP. No enviamos montos, categorías ni descripciones.
 - Suscripciones: el identificador de compra que entrega la tienda. No recibimos datos de tu tarjeta.
 - Comentarios que nos envíes: el texto, tu email si lo escribís, datos de la instalación y dirección IP, para responderte y evitar abusos.
@@ -94,7 +94,7 @@ You create backup files and they stay where you save them. The only exception is
 
 - Account (optional): a coded fingerprint (HMAC) of your Apple or Google identifier and of your email, and sign-up and last sign-in dates. Your name and email stay on your phone.
 - Cloud copy (optional): your data is encrypted on the phone (AES-256) before upload. We cannot read it or recover the key. We see its size and date, and keep the current and previous copies.
-- Circles: display name, payment alias if you add one, groups, members (including people without an account you add), expenses, payments, balances, comments, activity, invites, notification token and installation identifier.
+- Circles: display name, payment alias if you add one, groups, members (including people without an account you add), expenses, payments, balances, comments, activity, invites, reports (with a copy of the reported content), blocked people, notification token and installation identifier.
 - Usage analytics: random installation identifier; device model and type, system and app version; region, language and store country; install source; screens, sessions, ads seen, onboarding answers and subscription status. We derive an approximate country from the connection without storing the IP address. No amounts, categories or descriptions.
 - Subscriptions: the purchase identifier from the store. We never receive card details.
 - Feedback you send: the text, your email if you enter it, installation data and IP address, to reply and prevent abuse.
