@@ -25,6 +25,8 @@ Lo que cargás en un grupo de Círculos lo ven sus integrantes. Viaja y se guard
 
 La versión gratuita muestra anuncios de Google AdMob, que puede usar el identificador de publicidad y datos del dispositivo para mostrarlos, medirlos y detectar fraude.
 
+Para saber si nuestras propias campañas traen instalaciones usamos el SDK de Meta, que envía a Meta datos de uso de la app (como la instalación y las aperturas), datos del dispositivo y, si lo permitís, el identificador de publicidad. No le enviamos tus gastos, ingresos ni otros datos financieros.
+
 En iPhone te pedimos permiso de seguimiento y, en el Espacio Económico Europeo, Reino Unido y Suiza, tu consentimiento. Si no aceptás, los anuncios son no personalizados.
 
 Las consultas de tipos de cambio exponen tu dirección IP al servicio de cotización, sin otros datos tuyos.
@@ -39,7 +41,7 @@ Las consultas de tipos de cambio exponen tu dirección IP al servicio de cotizac
 
 ## 5. Proveedores y transferencia internacional
 
-Usamos Cloudflare (servidor), Supabase (base de datos), Vercel (analítica y suscripciones de versiones anteriores), Google (analítica, publicidad e ingreso), Apple (ingreso, pagos y atribución) y Expo (notificaciones).
+Usamos Cloudflare (servidor), Supabase (base de datos), Vercel (analítica y suscripciones de versiones anteriores), Google (analítica, publicidad e ingreso), Meta (medición de campañas), Apple (ingreso, pagos y atribución) y Expo (notificaciones).
 
 Pueden tratar datos fuera de tu país, incluidos Estados Unidos, que Argentina no considera un país con protección adecuada. Al crear tu cuenta te pedimos consentimiento expreso para esa transferencia (art. 12, Ley 25.326). No vendemos tus datos.
 
@@ -106,6 +108,8 @@ What you add to a Circles group is seen by its members. It is encrypted in trans
 
 The free version shows Google AdMob ads. Google may use the advertising identifier and device data to show and measure them and to detect fraud.
 
+To know whether our own campaigns bring installs we use the Meta SDK, which sends Meta app usage data (such as installs and opens), device data and, if you allow it, the advertising identifier. We do not send it your expenses, income or other financial data.
+
 On iPhone we ask for tracking permission and, in the EEA, UK and Switzerland, for your consent. If you decline, ads are non-personalized.
 
 Exchange rate requests expose your IP address to the rate service, without other data about you.
@@ -120,7 +124,7 @@ Exchange rate requests expose your IP address to the rate service, without other
 
 ## 5. Providers and international transfers
 
-We use Cloudflare (server), Supabase (database), Vercel (analytics and subscriptions of older versions), Google (analytics, ads and sign-in), Apple (sign-in, payments and attribution) and Expo (notifications).
+We use Cloudflare (server), Supabase (database), Vercel (analytics and subscriptions of older versions), Google (analytics, ads and sign-in), Meta (campaign measurement), Apple (sign-in, payments and attribution) and Expo (notifications).
 
 They may process data outside your country, including the United States, which Argentina does not consider to have adequate protection. We ask for your express consent to that transfer when you create an account (art. 12, Law 25,326). We do not sell your data.
 
