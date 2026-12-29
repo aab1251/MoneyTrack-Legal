@@ -1,6 +1,6 @@
 # Política de Privacidad
 
-Última actualización: 28 de diciembre de 2026
+Última actualización: 29 de diciembre de 2026
 
 Responsable: Alejandro Barrantes, desarrollador de MoneyTrack, República Argentina. Acá te contamos qué datos tratamos, para qué y cómo controlarlos.
 
@@ -12,7 +12,7 @@ Los archivos de respaldo los creás vos y quedan donde los guardes. La única ex
 
 ## 2. Lo que tratamos en nuestros servidores
 
-- Cuenta (opcional): una huella cifrada (HMAC) del identificador de Apple o Google y de tu email, y las fechas de alta y último ingreso. Tu nombre y tu email quedan en tu teléfono.
+- Cuenta (opcional): tu nombre y tu email, guardados cifrados; una huella cifrada (HMAC) del identificador de Apple o Google y de tu email; las fechas de alta y último ingreso; y si aceptaste recibir novedades. El cifrado es híbrido poscuántico (ML-KEM-1024 con X25519, y AES-256): la clave que permite leerlos no está en nuestros servidores y la tiene solo el responsable. Los usamos para identificar tu cuenta, darte soporte y avisarte sobre el servicio y, solo si lo aceptaste, para enviarte novedades y promociones.
 - Copia en la nube (opcional): tus datos se cifran en el teléfono (AES-256) antes de subir. No podemos leerla ni recuperar la clave. Vemos su tamaño y fecha, y conservamos la vigente y la anterior.
 - Círculos: nombre visible, alias de pago si lo cargás, grupos, miembros (incluidas personas sin cuenta que agregues), gastos, pagos, saldos, comentarios, actividad, invitaciones, denuncias (con una copia del contenido denunciado), personas bloqueadas, token de notificaciones e identificador de instalación.
 - Analítica de uso: identificador aleatorio de instalación; modelo y tipo de dispositivo, versión del sistema y de la app; región, idioma y país de la tienda; origen de la instalación; pantallas visitadas, sesiones, anuncios vistos, respuestas a la encuesta inicial y estado de la suscripción. Deducimos un país aproximado de la conexión, sin guardar la dirección IP. No enviamos montos, categorías ni descripciones.
@@ -35,6 +35,7 @@ Las consultas de tipos de cambio exponen tu dirección IP al servicio de cotizac
 - Suscripciones: la ejecución de la compra.
 - Analítica, seguridad y comentarios: nuestro interés legítimo en mantener y mejorar la app.
 - Publicidad personalizada: tu consentimiento, que podés retirar cuando quieras.
+- Novedades y promociones por email: tu consentimiento (una casilla que empieza sin marcar). Te podés dar de baja desde Perfil o escribiéndonos, sin perder la cuenta.
 
 ## 5. Proveedores y transferencia internacional
 
@@ -80,7 +81,7 @@ Publicaremos cualquier cambio con su fecha y, si es relevante, te avisaremos en 
 
 # Privacy Policy
 
-Last updated: December 28, 2026
+Last updated: December 29, 2026
 
 Controller: Alejandro Barrantes, developer of MoneyTrack, Argentina. This is what data we process, why, and how you control it.
 
@@ -92,7 +93,7 @@ You create backup files and they stay where you save them. The only exception is
 
 ## 2. What we process on our servers
 
-- Account (optional): a coded fingerprint (HMAC) of your Apple or Google identifier and of your email, and sign-up and last sign-in dates. Your name and email stay on your phone.
+- Account (optional): your name and email, stored encrypted; a coded fingerprint (HMAC) of your Apple or Google identifier and of your email; sign-up and last sign-in dates; and whether you chose to receive news. Encryption is hybrid post-quantum (ML-KEM-1024 with X25519, and AES-256): the key that can read them is not on our servers and only the controller holds it. We use them to identify your account, support you and tell you about the service and, only if you agreed, to send you news and offers.
 - Cloud copy (optional): your data is encrypted on the phone (AES-256) before upload. We cannot read it or recover the key. We see its size and date, and keep the current and previous copies.
 - Circles: display name, payment alias if you add one, groups, members (including people without an account you add), expenses, payments, balances, comments, activity, invites, reports (with a copy of the reported content), blocked people, notification token and installation identifier.
 - Usage analytics: random installation identifier; device model and type, system and app version; region, language and store country; install source; screens, sessions, ads seen, onboarding answers and subscription status. We derive an approximate country from the connection without storing the IP address. No amounts, categories or descriptions.
@@ -115,6 +116,7 @@ Exchange rate requests expose your IP address to the rate service, without other
 - Subscriptions: performance of the purchase.
 - Analytics, security and feedback: our legitimate interest in keeping and improving the app.
 - Personalized ads: your consent, which you can withdraw at any time.
+- News and offers by email: your consent (a box that starts unticked). You can unsubscribe from Profile or by writing to us, and keep your account.
 
 ## 5. Providers and international transfers
 
